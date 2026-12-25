@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hey there, I'm JagatChristiansen1504 🐛
 
-<!--
-**JagatChristiansen1504/JagatChristiansen1504** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Lifelong learner. Web developer.
 
-Here are some ideas to get you started:
+> Morning, I'm a database engineer. Trying out new frameworks. Building things with C++ & Python. Into tea and anime.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Quick intro
+
+- 🔭 Currently building a local-first app
+- 🌱 Learning Catalan and Romanian
+- 💬 Ask me about clean code
+- ⚡ Into climbing and gaming
+
+### Curious about
+
+- performance
+- CSS
+- databases
+
+### Currently
+
+- 🔨 Building a static site generator
+- 📚 Learning Lua and Elixir
